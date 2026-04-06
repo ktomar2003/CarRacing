@@ -1,0 +1,25 @@
+{
+  "displayName": "Utilities",
+  "name": "dev.bxbstudio.utilities",
+  "description": "The Unity CSharp Utilities library provides a bunch of useful tools that are missing from the UnityEngine assembly",
+  "version": "1.1.6",
+  "unity": "2020.3",
+  "unityRelease": "17f1",
+  "dependencies": {
+    "com.unity.mathematics": "1.2.6"
+  },
+  "documentationUrl": "https://github.com/BxB-Studio/Unity-CSharp-Utilities/blob/master/README.md",
+  "changelogUrl": "https://github.com/BxB-Studio/Unity-CSharp-Utilities/blob/master/README.md",
+  "licensesUrl": "https://github.com/BxB-Studio/Unity-CSharp-Utilities/blob/master/README.md",
+  "author": {
+    "name": "BxB Studio",
+    "email": "contact@bxbstudio.dev",
+    "url": "https://bxbstudio.dev"
+  },
+  "repository": {
+    "url": "https://github.com/mediamax07/uvc.git",
+    "type": "git",
+    "revision": "f9212ebcf80f6a31905a5705d91d6be3f71f7748"
+  },
+  "_fingerprint": "9f1c0a48a2ac59cebf7848162c814512"
+}

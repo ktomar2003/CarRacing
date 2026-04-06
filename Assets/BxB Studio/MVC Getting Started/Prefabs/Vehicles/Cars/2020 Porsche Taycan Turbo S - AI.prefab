@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &931041842904140295
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4945114616439855942, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: ai
+      value: 
+      objectReference: {fileID: 2133217661030906235}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855944, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855945, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_Mass
+      value: 2295
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855947, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_Name
+      value: 2020 Porsche Taycan Turbo S - AI
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945114616439855947, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+--- !u!1 &5209303661975359820 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4945114616439855947, guid: 8d01395e3cedd854e8f55ac2cbeb5750, type: 3}
+  m_PrefabInstance: {fileID: 931041842904140295}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133217661030906235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5209303661975359820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1357007334, guid: 7c0bac27308dcf24eb0bf21c68fb9c41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: 1
+  alternativeType: 3
+  chaseBehaviourType: 1
+  autoChaseTarget: 1
+  path: {fileID: 0}
+  sensorsMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  sensorsType: 0
+  chaseTarget: {fileID: 0}
+  aiLayer: Default
+  aiLayerIndex: 0
+  canChase: 0

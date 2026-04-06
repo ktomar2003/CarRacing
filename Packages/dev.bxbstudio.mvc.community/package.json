@@ -1,0 +1,20 @@
+{
+  "displayName": "Multiversal Vehicle Controller Community",
+  "name": "dev.bxbstudio.mvc.community",
+  "description": "Revolutionize Game Development and Unleash Realistic Racing, Arcade and Simulation Games with 40+ Beginner-Friendly Tools & Cutting-Edge Features!",
+  "version": "1.4.1-beta.4",
+  "unity": "2021.3",
+  "unityRelease": "41f1",
+  "dependencies": {
+    "com.unity.ai.navigation": "1.0.0-exp.4",
+    "com.unity.entities": "0.51.1-preview.21"
+  },
+  "documentationUrl": "https://mvc.gg/docs",
+  "changelogUrl": "https://mvc.gg/changelog",
+  "author": {
+    "name": "BxB Studio",
+    "email": "contact@mvc.gg",
+    "url": "https://mvc.gg"
+  },
+  "_fingerprint": "43e0ed75e7765b536d8db410b03da0c6"
+}
